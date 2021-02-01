@@ -34,14 +34,12 @@ User:
 High Level Wireframe
 •	Pages
 o	Main page
-	Weather
 	Watchlist
 	Portfolio
 	News
 o	Search
 o	Stock Price/Chart
 o	Make a Portfolio
-•	Weather
 o	To be included with each section or just one section
 •	Watchlist
 o	Watchlist – to be saved to localStorage and available upon refresh
@@ -65,3 +63,9 @@ o	Hight level to include some readme info
 Resources
 
 1.	Charts:  https://www.chartjs.org
+
+
+
+WireFrames
+
+
