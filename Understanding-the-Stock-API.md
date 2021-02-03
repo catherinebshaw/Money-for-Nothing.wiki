@@ -8,7 +8,7 @@ We chose this API over the intraday one because there was less data to deal with
 
 ## How to use the API
 
-The documentation and examples for the API help understand how to use it.
+The [documentation and examples for the API](https://www.alphavantage.co/documentation/#daily) help understand how to use it.
 
 The basic query is: https://www.alphavantage.co/query?
 
