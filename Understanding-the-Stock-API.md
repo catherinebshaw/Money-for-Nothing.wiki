@@ -17,7 +17,7 @@ In addition, there are 3 requirements we must state: A "function", a "symbol", a
 1. Our function for the daily API is "function=TIME_SERIES_DAILY"
 - E.g. https://www.alphavantage.co/query?function=TIME_SERIES_DAILY
 
-2.The Symbol is the group of letters used to identify a companies stock. The symbol for Apple Inc is symbol=IBM.
+2. The Symbol is the group of letters used to identify a companies stock. The symbol for Apple Inc is symbol=IBM.
 - E.g. https://www.alphavantage.co/query?function=TIME_SERIES_DAILY&symbol=AAPL
 
 3. The final piece is API key. This normally can be attained by registering with the website. My apikey=RTGQ9JMEEPU9J881.
