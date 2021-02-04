@@ -76,7 +76,7 @@ Example taken from the project code
       [${qEarningsGrowthYOY}]\nTheir Quarterly Revenue Growth is: [${qRevenueGrowthYOY}]`)
       console.log('query')
 
-In the above example, we set the await fetch function to equal compInfo, and then used compInfo to assign information from the object to their own variables.
+In the above example, we set the `await fetch()` function to equal compInfo, and then used compInfo to assign information from the object to their own variables.
 
     sector = compInfo.Sector
 
