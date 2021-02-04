@@ -43,7 +43,7 @@ Using "await" makes it process synchronous (i think), and VS will ask us to pref
         await fetch(https://www.alphavantage.co/query?function=TIME_SERIES_DAILY&symbol=AAPL)
     }
 
-We can take this a step further and equate the "await-fetch" statement equal to a variable for easy use in the future.
+We can take this a step further and equate the "await-fetch" statement to a variable for easy use in the future.
      
     async function exampleFunction() {
         var jsonObj = await fetch(https://www.alphavantage.co/query?function=TIME_SERIES_DAILY&symbol=AAPL)
