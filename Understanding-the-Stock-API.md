@@ -27,7 +27,7 @@ Searching this query in the browser returns to us data in the form of JSON, whic
 
 ## Using the API Query in Javascript
 
-To use the API in Javascript we need to use to fetch function.
+To use the API in Javascript we need to use the fetch function.
     
     fetch(https://www.alphavantage.co/query?function=TIME_SERIES_DAILY&symbol=AAPL)
 
@@ -38,6 +38,7 @@ We can make the code will till the json data is loaded before proceeding with th
     await fetch(https://www.alphavantage.co/query?function=TIME_SERIES_DAILY&symbol=AAPL)
 
 Using "await" makes it process synchronous (i think), and VS will ask us to prefix the encompassing function with "async"
+    
     async function exampleFunction() {
         await fetch(https://www.alphavantage.co/query?function=TIME_SERIES_DAILY&symbol=AAPL)
     }
