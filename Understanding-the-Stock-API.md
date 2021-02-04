@@ -27,23 +27,23 @@ Searching this query in the browser returns to us data in the form of JSON, whic
 
 ## Using the API Query in Javascript
 
-To use the API in Javascript we need to use the fetch function.
+To use the API in Javascript we need to use the `fetch()` function.
     
     fetch(https://www.alphavantage.co/query?function=TIME_SERIES_DAILY&symbol=AAPL)
 
 This function will run asynchronously, returning a pointer(promise) and running the remaining code while it loads the json data in the background (I think)
 
-We can make the code will till the json data is loaded before proceeding with the rest of the code by using the "await" keyword.
+We can make the code will till the JSON data is loaded before proceeding with the rest of the code by using the `await` keyword.
     
     await fetch(https://www.alphavantage.co/query?function=TIME_SERIES_DAILY&symbol=AAPL)
 
-Using "await" makes it process synchronous (i think), and VS will ask us to prefix the encompassing function with "async"
+Using `await` makes it process synchronous (i think), and VS will ask us to prefix the encompassing function with `async`
     
     async function exampleFunction() {
         await fetch(https://www.alphavantage.co/query?function=TIME_SERIES_DAILY&symbol=AAPL)
     }
 
-We can take this a step further and equate the "await-fetch" statement to a variable for easy use in the future.
+We can take this a step further and equate the `await fetch()` statement to a variable for easy use in the future.
      
     async function exampleFunction() {
         var jsonObj = await fetch(https://www.alphavantage.co/query?function=TIME_SERIES_DAILY&symbol=AAPL)
@@ -76,4 +76,8 @@ Example taken from the project code
       [${qEarningsGrowthYOY}]\nTheir Quarterly Revenue Growth is: [${qRevenueGrowthYOY}]`)
       console.log('query')
 
-In the above example, set the await fetch function to equal compInfo, and then used compInfo to assign information from the object to their own variables.
+In the above example, we set the await fetch function to equal compInfo, and then used compInfo to assign information from the object to their own variables.
+
+    sector = compInfo.Sector
+
+This sets whatever Sector is in the JSON data to the variable `sector`
