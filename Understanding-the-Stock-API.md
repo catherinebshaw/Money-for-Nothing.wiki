@@ -48,3 +48,32 @@ We can take this a step further and equate the "await-fetch" statement to a vari
     async function exampleFunction() {
         var jsonObj = await fetch(https://www.alphavantage.co/query?function=TIME_SERIES_DAILY&symbol=AAPL)
     }
+
+Now by using the `jsonObj` variable we can delve into the object/array returned in the JSON data to pinpoint what we need.
+
+## Using this in the project
+
+Example taken from the project code
+
+    // Uses the query to find the searched companies' information
+    async function companySearch(query) {
+      // API query is saved to a variable
+      compInfo = await fetch(`https://www.alphavantage.co/query?function=OVERVIEW&symbol=${query}&outputsize=size&apikey=RTGQ9JMEEPU9J881`).then(r => 
+      r.json())
+
+      console.log(compInfo)
+      // Saves needed information in their own variables
+      sector = compInfo.Sector
+      exchange = compInfo.Exchange
+      qEarningsGrowthYOY = compInfo.QuarterlyEarningsGrowthYOY
+      qRevenueGrowthYOY = compInfo.QuarterlyRevenueGrowthYOY
+      compName = compInfo.Name
+      yearHigh = parseFloat(compInfo["52WeekHigh"]).toFixed(2)
+      yearLow = parseFloat(compInfo["52WeekLow"]).toFixed(2)
+
+      // LOGS INFO TO THE CONSOLE
+      console.log(`${query}'s info\nTheir sector is: [${sector}]\nTheir exchange is: [${exchange}]\nTheir Quarter Earnings is: 
+      [${qEarningsGrowthYOY}]\nTheir Quarterly Revenue Growth is: [${qRevenueGrowthYOY}]`)
+      console.log('query')
+
+In the above example, set the await fetch function to equal compInfo, and then used compInfo to assign information from the object to their own variables.
