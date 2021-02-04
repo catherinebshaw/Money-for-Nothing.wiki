@@ -29,24 +29,24 @@ Searching this query in the browser returns to us data in the form of JSON, whic
 
 To use the API in Javascript we need to use the `fetch()` function.
     
-    fetch(https://www.alphavantage.co/query?function=TIME_SERIES_DAILY&symbol=AAPL)
+    fetch(https://www.alphavantage.co/query?function=TIME_SERIES_DAILY&symbol=AAPL&apikey=RTGQ9JMEEPU9J881)
 
 This function will run asynchronously, returning a pointer(promise) and running the remaining code while it loads the json data in the background (I think)
 
 We can make the code will till the JSON data is loaded before proceeding with the rest of the code by using the `await` keyword.
     
-    await fetch(https://www.alphavantage.co/query?function=TIME_SERIES_DAILY&symbol=AAPL)
+    await fetch(https://www.alphavantage.co/query?function=TIME_SERIES_DAILY&symbol=AAPL&apikey=RTGQ9JMEEPU9J881)
 
 Using `await` makes it process synchronous (i think), and VS will ask us to prefix the encompassing function with `async`
     
     async function exampleFunction() {
-        await fetch(https://www.alphavantage.co/query?function=TIME_SERIES_DAILY&symbol=AAPL)
+        await fetch(https://www.alphavantage.co/query?function=TIME_SERIES_DAILY&symbol=AAPL&apikey=RTGQ9JMEEPU9J881)
     }
 
 We can take this a step further and equate the `await fetch()` statement to a variable for easy use in the future.
      
     async function exampleFunction() {
-        var jsonObj = await fetch(https://www.alphavantage.co/query?function=TIME_SERIES_DAILY&symbol=AAPL)
+        var jsonObj = await fetch(https://www.alphavantage.co/query?function=TIME_SERIES_DAILY&symbol=AAPL&apikey=RTGQ9JMEEPU9J881)
     }
 
 Now by using the `jsonObj` variable we can delve into the object/array returned in the JSON data to pinpoint what we need.
